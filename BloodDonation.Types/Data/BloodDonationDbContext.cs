@@ -8,6 +8,7 @@ namespace BloodDonation.Types.Data
         public DbSet<Hospital> Hospital { get; set; }
         public DbSet<NeedForBlood> NeedForBlood { get; set; }
         public DbSet<User> User { get; set; }
+        public DbSet<PushSubscription> PushSubscription { get; set; }
 
         public BloodDonationDbContext(DbContextOptions<BloodDonationDbContext> options) : base(options)
         {

@@ -11,6 +11,8 @@ builder.Services.AddScoped<IBloodGroupService, BloodGroupService>();
 builder.Services.AddScoped<IHospitalService, HospitalService>();
 builder.Services.AddScoped<INeedForBloodService, NeedForBloodService>();
 builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<IPushSubscriptionService, PushSubscriptionService>();
+builder.Services.AddScoped<IPushNotificationService, PushNotificationService>();
 builder.Services.TryAddSingleton<IHttpContextAccessor, HttpContextAccessor>();
 builder.Services.AddDbContext<BloodDonation.Types.Data.BloodDonationDbContext>(options =>
 {

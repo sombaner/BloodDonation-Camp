@@ -123,5 +123,9 @@
             &copy; 2023 - Kan Bağışı Sistemi
         </div>
     </footer>
+    @if (userTypeId == (int)UserType.Donor)
+    {
+        <script src="~/js/push-notifications.js"></script>
+    }
 </body>
 </html>
